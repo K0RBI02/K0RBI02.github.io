@@ -7,6 +7,15 @@
     <language>en</language>
     <atom:link href="https://k0rbi02.github.io/src/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Why It's Not Always the Mouse's Fault</title>
+      <link>https://k0rbi02.github.io/src/blog/why-it-is-not-always-the-mouse-s-fault/</link>
+      <guid isPermaLink="true">https://k0rbi02.github.io/src/blog/why-it-is-not-always-the-mouse-s-fault/</guid>
+      <description>Jumpy scrolling, a drifting cursor, double clicks you never made. The classic mouse problems, their real causes and the fixes.</description>
+      <category>Basics</category>
+      <dc:creator>Korbi &amp; Claude</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Internet on the Road: Public Wi‑Fi, Roaming and VPN Apps</title>
       <link>https://k0rbi02.github.io/src/blog/internet-on-the-road/</link>
       <guid isPermaLink="true">https://k0rbi02.github.io/src/blog/internet-on-the-road/</guid>
